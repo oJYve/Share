@@ -20,7 +20,7 @@ class ContactType extends AbstractType
             ->add('sujet', TextType::class, ['attr'=> ['class' => 'form-control'], 'label_attr' => ['class' => 'form_label mt-4']])
             ->add('email', EmailType::class, ['attr'=> ['class' => 'form-control'], 'label_attr' => ['class' => 'form_label mt-4']])
             ->add('message', TextareaType::class, ['attr'=> ['class' => 'form-control', 'rows' => '7'], 'label_attr' => ['class' => 'form_label mt-4']])
-            ->add('Send', SubmitType::class, ['attr'=> ['class' => 'btn btn-primary'], 'row_attr' => ['class' => 'text-center mt-4']])
+            ->add('Send', SubmitType::class, ['attr'=> ['class' => 'btn btn-secondary'], 'row_attr' => ['class' => 'text-center mt-4']])
         ;
     }
 
